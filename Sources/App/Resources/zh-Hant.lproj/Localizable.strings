@@ -1617,6 +1617,9 @@ Home Assistant 為開源軟體、倡導隱私保護並於您的家中進行本�
 "sensors.camera_stream.setting.stream_port" = "串流通訊埠";
 "sensors.camera_stream.setting.username" = "使用者名稱";
 "sensors.geocoded_location.setting.use_zones" = "使用區域名稱";
+"server_certificate.summary.fingerprint" = "SHA-256 指紋：%@";
+"server_certificate.summary.issuer" = "簽發者：%@";
+"server_certificate.summary.subject" = "簽發對象：%@";
 "server_identity.about.conflicting.header" = "共用相同 ID 的伺服器";
 "server_identity.about.fix.body" = "為其中一台伺服器指定新的 ID。在同一網路上，Home Assistant 可在設定 > 修復中提供此功能。或者請在其中一台伺服器上刪除 .storage/core.uuid 檔案並重新啟動。資料和設定不受影響。";
 "server_identity.about.fix.title" = "如何修復";
@@ -3180,6 +3183,9 @@ Home Assistant 為開源軟體、倡導隱私保護並於您的家中進行本�
 "web_view.empty_state.open_settings_button" = "開啟 App 設定";
 "web_view.empty_state.reauthenticate_button" = "重新認證";
 "web_view.empty_state.retry_button" = "重試";
+"web_view.empty_state.server_certificate.untrusted.body" = "%@ 使用了裝置不信任的憑證，例如自我簽署憑證或自己的憑證授權單位所核發的憑證。只有在該憑證是由自行設定時，才建議信任此憑證。";
+"web_view.empty_state.server_certificate.untrusted.title" = "憑證不受信任";
+"web_view.empty_state.server_certificate.untrusted.trust_button" = "信任憑證";
 "web_view.empty_state.title" = "您已斷線";
 "web_view.no_url_available.body" = "🔐  由於您的安全設定，沒有所允許使用的網址。\
 \
